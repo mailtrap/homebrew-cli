@@ -5,21 +5,21 @@
 class Mailtrap < Formula
   desc "CLI for the Mailtrap email delivery platform"
   homepage "https://github.com/mailtrap/mailtrap-cli"
-  version "0.10.0"
+  version "0.11.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/mailtrap/mailtrap-cli/releases/download/v0.10.0/mailtrap-cli_0.10.0_darwin_amd64.tar.gz"
-      sha256 "49b73f4b9683e8c0768b7f480a7b1da24cb17f56f3710e0ca69b881e0ff5e20e"
+      url "https://github.com/mailtrap/mailtrap-cli/releases/download/v0.11.0/mailtrap-cli_0.11.0_darwin_amd64.tar.gz"
+      sha256 "3f39b3c57b3488752c6f9846b9bdbd0821461408b656e5b731739160c2d4b473"
 
       define_method(:install) do
         bin.install "mailtrap"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/mailtrap/mailtrap-cli/releases/download/v0.10.0/mailtrap-cli_0.10.0_darwin_arm64.tar.gz"
-      sha256 "582f0d3c37fefa132231bd29e2cc5660495f8f7598e3b2ca8cdc8ac4e41f7e17"
+      url "https://github.com/mailtrap/mailtrap-cli/releases/download/v0.11.0/mailtrap-cli_0.11.0_darwin_arm64.tar.gz"
+      sha256 "9806558c08fda86c5e137591d797dbe0f1a81eb6f513bce47a9d5d0373b7a998"
 
       define_method(:install) do
         bin.install "mailtrap"
@@ -29,15 +29,15 @@ class Mailtrap < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/mailtrap/mailtrap-cli/releases/download/v0.10.0/mailtrap-cli_0.10.0_linux_amd64.tar.gz"
-      sha256 "911f3d20bce2459a8a26ab8b21dc9d5a885004b5e70ab48e7b7a1e4d9b663b63"
+      url "https://github.com/mailtrap/mailtrap-cli/releases/download/v0.11.0/mailtrap-cli_0.11.0_linux_amd64.tar.gz"
+      sha256 "caa436da494ceffc86242e82a063b162d77dd1f9f2685b41f11102a30d1134cf"
       define_method(:install) do
         bin.install "mailtrap"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/mailtrap/mailtrap-cli/releases/download/v0.10.0/mailtrap-cli_0.10.0_linux_arm64.tar.gz"
-      sha256 "c1b3f12ab14760b3f3a30a6e7f4559d6cab98a7e7d2a717235239b3330ec0b2c"
+      url "https://github.com/mailtrap/mailtrap-cli/releases/download/v0.11.0/mailtrap-cli_0.11.0_linux_arm64.tar.gz"
+      sha256 "b09068c4e1bfee56dd4e4f1250491b26b61b572897bc26f198c7fb61088b8668"
       define_method(:install) do
         bin.install "mailtrap"
       end
